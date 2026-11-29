@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Rayhan Zaman Rafee 👋
 
-<!--
-**Rafee885/Rafee885** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Programmer & Software Engineer** from Bangladesh. IEEE member.
+Dept. of CSE, Jahangirnagar University. I build web applications, WordPress/WooCommerce plugins and custom backends.
 
-Here are some ideas to get you started:
+## Skills
+- **Languages:** PHP, JavaScript, Python, SQL, HTML, CSS
+- **Web:** WordPress, WooCommerce, REST APIs, Node.js
+- **Tools:** Git, GitHub, Linux, VS Code, Chrome DevTools
+- **Focus:** custom plugin development, performance optimisation, SEO-friendly web builds
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me online
+- LinkedIn: https://www.linkedin.com/in/rayhan-zaman-rafee-499898340/
+- YouTube: https://www.youtube.com/@Engr.RayhanZamanRafee
+- Facebook: https://www.facebook.com/rayhan.zaman.rafee
+- GitHub: https://github.com/Rafee885
